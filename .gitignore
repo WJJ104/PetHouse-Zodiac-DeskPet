@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/pethouse/
+build/setupwork/
+dist/
+release/
+*.spec.bak
+*.broken.json
+.workbuddy/
+*.miora

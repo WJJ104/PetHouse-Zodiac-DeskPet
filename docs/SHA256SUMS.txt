@@ -1,0 +1,7 @@
+# SHA-256 checksums for PetHouse 1.0.0 (local build artifacts)
+# Verify from the project root with:
+#   Get-FileHash ./release/PetHouse_Setup_1.0.0.exe -Algorithm SHA256
+# Generated 2026-12-30
+
+218dd3a0f17323f1babf038787b3fb5d501daff0cb4830097b49fcbdffa838c8  PetHouse_Setup_1.0.0.exe
+0daa083b1ba7f8c880a76bd2537901257b74f04df40c7e82d15ab84d3164d72e  PetHouse_Portable.zip

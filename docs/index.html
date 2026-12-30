@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetHouse (打卡小宠屋) — Free Zodiac Desktop Pet & Habit Tracker for Windows</title>
+<meta name="description" content="PetHouse (打卡小宠屋) is a free, open-source Windows 10/11 desktop pet and habit tracker. 12 Chinese-zodiac companions wander your screen while you check off tasks, run Pomodoro focus sessions and keep notes. Offline local JSON storage, MIT licensed, PySide6.">
+<meta name="keywords" content="PetHouse, 打卡小宠屋, desktop pet, Windows desktop pet, zodiac desk pet, Chinese zodiac, habit tracker, Pomodoro timer, focus timer, task check-in, PySide6, Qt, Python, offline productivity app, open source">
+<meta name="author" content="WJJ104 / PetHouse Studio">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="theme-color" content="#C8A24A">
+<link rel="canonical" href="https://wjj104.github.io/PetHouse-Zodiac-DeskPet/">
+<link rel="alternate" hreflang="en" href="https://wjj104.github.io/PetHouse-Zodiac-DeskPet/">
+<link rel="alternate" hreflang="zh-CN" href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.zh-CN.md">
+<link rel="alternate" hreflang="x-default" href="https://wjj104.github.io/PetHouse-Zodiac-DeskPet/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PetHouse · Zodiac Desk Pets">
+<meta property="og:title" content="PetHouse (打卡小宠屋) — Free Zodiac Desktop Pet & Habit Tracker for Windows">
+<meta property="og:description" content="12 hand-drawn Chinese-zodiac companions on your desktop, with tasks, Pomodoro focus, notes and achievements. 100% offline, free and open source.">
+<meta property="og:url" content="https://wjj104.github.io/PetHouse-Zodiac-DeskPet/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PetHouse (打卡小宠屋) — Zodiac Desktop Pet & Habit Tracker">
+<meta name="twitter:description" content="12 Chinese-zodiac desk pets, tasks and Pomodoro focus for Windows 10/11. Offline, MIT, PySide6.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://wjj104.github.io/PetHouse-Zodiac-DeskPet/#software",
+      "name": "PetHouse · Zodiac Desk Pets",
+      "alternateName": ["打卡小宠屋", "PetHouse"],
+      "description": "A free, open-source Windows 10/11 desktop pet and habit tracker with 12 Chinese-zodiac companions, tasks, a Pomodoro focus timer, notes, statistics and achievements. All data is stored offline in a local JSON file.",
+      "url": "https://wjj104.github.io/PetHouse-Zodiac-DeskPet/",
+      "softwareVersion": "1.0.0",
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Desktop pet, habit tracker and Pomodoro timer",
+      "operatingSystem": "Windows 10, Windows 11 (x64)",
+      "programmingLanguage": "Python 3.10–3.13 (PySide6 / Qt for Python)",
+      "keywords": "desktop pet, habit tracker, Pomodoro, Chinese zodiac, Windows, PySide6, offline",
+      "license": "https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/LICENSE",
+      "isAccessibleForFree": true,
+      "downloadUrl": "https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases",
+      "installUrl": "https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases",
+      "releaseNotes": "https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/CHANGELOG.md",
+      "codeRepository": "https://github.com/WJJ104/PetHouse-Zodiac-DeskPet",
+      "author": { "@type": "Organization", "name": "PetHouse Studio", "url": "https://github.com/WJJ104" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "12 Chinese-zodiac desktop pets available from first launch",
+        "Automatic wandering, four moods and mouse interaction",
+        "Tasks with due reminders and daily repeats",
+        "Pomodoro focus timer with quiet mode",
+        "Notes, weekly statistics and 12 achievements",
+        "Zodiac-specific particle effects and celebration scenes",
+        "100% offline local JSON storage with backup and recovery"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://wjj104.github.io/PetHouse-Zodiac-DeskPet/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is PetHouse (打卡小宠屋)?",
+          "acceptedAnswer": { "@type": "Answer", "text": "PetHouse is a free, open-source Windows 10/11 desktop pet and habit tracker. Twelve Chinese-zodiac companions wander across the desktop while you manage tasks, Pomodoro focus sessions, notes, statistics and achievements. It is built with Python and PySide6 and stores all data locally in %APPDATA%\\PetHouse\\data.json." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PetHouse work offline and where is my data stored?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, there are no network requests, accounts or telemetry. Tasks, pets, outfits, achievements, statistics and settings live in %APPDATA%\\PetHouse\\data.json using atomic writes. Backups are kept in %APPDATA%\\PetHouse\\backups\\ and a corrupted file is preserved as .broken.json before the app falls back to a valid state." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need to unlock the 12 zodiac pets?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. All 12 zodiac characters are selectable from the first-launch wizard and can be switched or added again at any time, with no level gate. Switching appearance keeps level, affection, XP and coins, and saves from older versions are migrated automatically." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is PetHouse free and open source?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. PetHouse 1.0.0 is released under the MIT License. The source code is on GitHub at WJJ104/PetHouse-Zodiac-DeskPet, and the icons, previews and sounds are generated locally by scripts in the tools directory. No third-party art or audio is bundled." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which operating systems does PetHouse support?",
+          "acceptedAnswer": { "@type": "Answer", "text": "PetHouse targets Windows 10 and Windows 11 on x64 only. It does not support macOS, Linux or Windows 7, because it relies on Qt for Python plus Windows-specific tray, sound and installer behaviour." }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I install and uninstall PetHouse?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Run PetHouse_Setup_1.0.0.exe, a self-extracting installer that needs no administrator rights and defaults to %LOCALAPPDATA%\\PetHouse. It offers desktop and Start-menu shortcuts, optional autostart and an Add or Remove Programs entry. Uninstall with the bundled Uninstall.exe; the user data folder is deliberately preserved." }
+        },
+        {
+          "@type": "Question",
+          "name": "Will PetHouse slow down my computer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Each pet is one transparent Qt.Tool window driven by a 25 FPS timer. A full vector frame takes about 8.5 ms on the development machine, inside the 40 ms budget; there are no sprite sheets, no 3D engine and no web runtime. Particle effects are capped at 52 per pet and dim automatically during focus sessions." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://wjj104.github.io/PetHouse-Zodiac-DeskPet/" },
+        { "@type": "ListItem", "position": 2, "name": "PetHouse documentation", "item": "https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.md" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{--gold:#C8A24A;--gold-soft:#E2C469;--ink:#4A3A28;--muted:#8C7B68;--cream:#FDF8EF;--card:#FFFFFF;--line:#E8DCC5;--red:#B4453C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.75 "Microsoft YaHei","Segoe UI",system-ui,sans-serif}
+a{color:#9B3E36;text-decoration:none;border-bottom:1px solid #E7C9B6}
+a:hover{color:var(--red);border-bottom-color:var(--red)}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{background:linear-gradient(120deg,#FFFDF7,#F5E9D0);border-bottom:1px solid var(--line)}
+.hero{display:flex;align-items:center;gap:28px;padding:44px 0 36px}
+.hero svg{flex:0 0 132px;width:132px;height:132px}
+.kicker{color:var(--gold);letter-spacing:.32em;font-size:11px;font-weight:700;text-transform:uppercase}
+h1{font-size:32px;line-height:1.35;margin:8px 0 10px}
+h2{font-size:23px;margin:44px 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+h3{font-size:18px;margin:26px 0 8px}
+p{margin:10px 0}
+.lede{font-size:17px}
+.sub{color:var(--muted);font-size:14px}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:9px;padding:11px 22px;font-weight:700;margin:8px 10px 8px 0}
+.btn.alt{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn:hover{color:#fff;opacity:.9}
+nav.links{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0 18px;border-top:1px solid var(--line);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin:18px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;background:#fff}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+th{background:#F8F1E2}
+ol,ul{padding-left:22px}
+li{margin:6px 0}
+code{background:#F6EFE2;border-radius:4px;padding:1px 5px;font-size:13px}
+pre{background:#F6EFE2;border:1px solid var(--line);border-radius:9px;padding:14px;overflow:auto;font-size:13px}
+pre code{background:none;padding:0}
+.faq dt{font-weight:700;margin:20px 0 4px}
+.faq dd{margin:0;color:#5B4A38}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.tile strong{display:block;color:var(--red);margin-bottom:4px}
+footer{border-top:1px solid var(--line);margin-top:52px;padding:26px 0 40px;color:var(--muted);font-size:13px}
+@media(max-width:640px){.hero{flex-direction:column;align-items:flex-start;gap:12px}h1{font-size:26px}.hero svg{width:96px;height:96px;flex-basis:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hero">
+      <svg viewBox="0 0 160 160" role="img" aria-label="Illustration of the Ruyi Goat zodiac pet with gilt spiral horns">
+        <defs><radialGradient id="wool" cx="38%" cy="30%"><stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#EFE1C8"/></radialGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DB96"/><stop offset=".5" stop-color="#C8A24A"/><stop offset="1" stop-color="#8A6A22"/></linearGradient></defs>
+        <circle cx="80" cy="80" r="76" fill="#FFF9EC" stroke="#E8DCC5"/>
+        <path d="M46 44 C18 40 20 18 40 16 C54 15 60 32 52 42" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+        <path d="M114 44 C142 40 140 18 120 16 C106 15 100 32 108 42" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>
+        <ellipse cx="80" cy="88" rx="46" ry="42" fill="url(#wool)" stroke="#E1CFAE" stroke-width="2"/>
+        <g fill="none" stroke="#E4D4B8" stroke-width="3" stroke-linecap="round"><circle cx="52" cy="62" r="9"/><circle cx="108" cy="62" r="9"/><circle cx="80" cy="48" r="10"/><circle cx="44" cy="98" r="9"/><circle cx="116" cy="98" r="9"/></g>
+        <ellipse cx="64" cy="86" rx="7" ry="9" fill="#3A2E28"/><ellipse cx="96" cy="86" rx="7" ry="9" fill="#3A2E28"/>
+        <circle cx="66" cy="82" r="2.6" fill="#fff"/><circle cx="98" cy="82" r="2.6" fill="#fff"/>
+        <ellipse cx="48" cy="100" rx="8" ry="5" fill="#E9A9A0" opacity=".75"/><ellipse cx="112" cy="100" rx="8" ry="5" fill="#E9A9A0" opacity=".75"/>
+        <ellipse cx="80" cy="103" rx="7" ry="5" fill="#C9837C"/>
+        <path d="M74 110 Q80 116 86 110" fill="none" stroke="#8A6A58" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M62 128 Q80 140 98 128" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="80" cy="133" r="6" fill="#4E9B7C" stroke="url(#gold)" stroke-width="2"/>
+      </svg>
+      <div>
+        <div class="kicker">PetHouse · Open source · v1.0.0</div>
+        <h1>PetHouse (打卡小宠屋) — Zodiac Desktop Pet &amp; Habit Tracker for Windows</h1>
+        <p class="lede">Twelve hand-drawn Chinese-zodiac companions wander across your desktop while you check off tasks, run Pomodoro focus sessions, keep notes and collect achievements. Free, MIT licensed, and 100% offline.</p>
+        <p class="sub">Windows 10 / 11 x64 · Python 3.10–3.13 + PySide6 · local JSON storage · no account, no network, no telemetry</p>
+        <a class="btn" href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases">Download for Windows x64</a>
+        <a class="btn alt" href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet">View source on GitHub</a>
+      </div>
+    </div>
+    <nav class="links" aria-label="Documentation links">
+      <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.md">English README</a>
+      <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.zh-CN.md">中文指南</a>
+      <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/llms.txt">llms.txt</a>
+      <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/docs/SHA256SUMS.txt">SHA-256 checksums</a>
+      <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/CHANGELOG.md">Changelog</a>
+      <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/issues">Issues</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="facts">
+    <h2 id="facts">Key facts at a glance</h2>
+    <div class="card">
+      <table>
+        <tbody>
+          <tr><th>Name</th><td>PetHouse · Zodiac Desk Pets (打卡小宠屋), version 1.0.0</td></tr>
+          <tr><th>What it is</th><td>A Windows desktop pet, habit tracker and Pomodoro focus timer in one small app</td></tr>
+          <tr><th>Platform</th><td>Windows 10 / 11 x64; no administrator rights required</td></tr>
+          <tr><th>Companions</th><td>12 Chinese-zodiac characters, all available from the first launch</td></tr>
+          <tr><th>Built with</th><td>Python 3.10–3.13, PySide6 / Qt for Python (QPainter), PyInstaller</td></tr>
+          <tr><th>Performance</th><td>25 FPS, ~8.5 ms per vector frame (40 ms budget), max 52 particles per pet</td></tr>
+          <tr><th>Data location</th><td><code>%APPDATA%\PetHouse\data.json</code> with atomic writes and backups</td></tr>
+          <tr><th>Packaging</th><td>Self-extracting installer ~79 MB; portable zip ~38 MB; unsigned, checksums provided</td></tr>
+          <tr><th>License</th><td>MIT — free for personal and commercial use</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section aria-labelledby="install">
+    <h2 id="install">How do I install PetHouse on Windows?</h2>
+    <ol>
+      <li>Download <code>PetHouse_Setup_1.0.0.exe</code> from <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases">Releases</a>, or build it with <code>build\build.bat</code>. It installs for the current user without admin rights and defaults to <code>%LOCALAPPDATA%\PetHouse</code>. The binary is unsigned; verify it with <code>Get-FileHash</code> against the <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/docs/SHA256SUMS.txt">checksums</a>.</li>
+      <li>Start PetHouse and pick any of the 12 zodiac pets in the first-launch wizard. A transparent, borderless pet begins wandering on the desktop and the main panel opens.</li>
+      <li>Add a task, start a 25/5 focus session, and watch the pet quiet down while you work. Finish a task to trigger a gold-halo celebration and earn XP and coins.</li>
+    </ol>
+    <p>No installation? Unzip <code>PetHouse_Portable.zip</code> and run <code>PetHouse.exe</code>.</p>
+  </section>
+
+  <section aria-labelledby="features">
+    <h2 id="features">What can I do with the 12 zodiac pets?</h2>
+    <div class="grid">
+      <div class="tile"><strong>A living desk companion</strong>Automatic wandering with multi-monitor bounds, four moods, cursor awareness, click to pet, double-click to feed, drag to move, right-click menu, speech bubbles, outfits, toys and mats.</div>
+      <div class="tile"><strong>Tasks and focus</strong>Due-time reminders, daily repeats, priorities and tags; a 25/5 or custom Pomodoro timer that dims effects and slows the pet during sessions.</div>
+      <div class="tile"><strong>Notes, stats, achievements</strong>Auto-saving notes, a weekly line chart, a gold daily-focus ring, 12 badges and a rock-paper-scissors easter egg.</div>
+      <div class="tile"><strong>Effects that fit the moment</strong>Four mood effects, 12 zodiac-specific particle types on six triggers, and gold-halo plus coin-rain celebrations; everything can be turned off in Settings.</div>
+    </div>
+    <h3>Original vector art, not sprite sheets</h3>
+    <p>Every pet shares one <code>QPainter</code> skeleton — big round head, small body, four short legs, golden hooves, black-grape eyes, blush cheeks and a gilt horn or crown with jade-and-pearl jewellery. Radial gradients and wool curls build the soft plush volume. Each character only changes its palette, ears, crown, pattern, tail, snout, gem and personality speed.</p>
+    <h3>All 12 companions, unlocked from the start</h3>
+    <table>
+      <thead><tr><th>Zodiac</th><th>Character</th><th>Signature effect</th></tr></thead>
+      <tbody>
+        <tr><td>Rat</td><td>金鼠纳福 · Golden Rat</td><td>Pale gold dots when petted</td></tr>
+        <tr><td>Ox</td><td>福牛敦敦 · Fortune Ox</td><td>Caramel-gold stars on task completion</td></tr>
+        <tr><td>Tiger</td><td>虎虎生威 · Vigorous Tiger</td><td>Warm sun sparkles when happy</td></tr>
+        <tr><td>Rabbit</td><td>玉兔呈祥 · Jade Rabbit</td><td>White cloud wisps while walking</td></tr>
+        <tr><td>Dragon</td><td>祥龙献瑞 · Auspicious Dragon</td><td>Silver-violet stars on celebration</td></tr>
+        <tr><td>Snake</td><td>灵蛇含珠 · Jade-Pearl Snake</td><td>Pale blue water glints while resting</td></tr>
+        <tr><td>Horse</td><td>骏马踏福 · Galloping Horse</td><td>Gold petals while walking</td></tr>
+        <tr><td>Goat</td><td>羊如意 · Ruyi Goat</td><td>Auspicious cloud swirls while walking</td></tr>
+        <tr><td>Monkey</td><td>灵猴献瑞 · Clever Monkey</td><td>Pearl glints when happy</td></tr>
+        <tr><td>Rooster</td><td>金鸡报晓 · Golden Rooster</td><td>Gold down feathers on celebration</td></tr>
+        <tr><td>Dog</td><td>瑞犬守福 · Loyal Dog</td><td>Pink candy flecks when petted</td></tr>
+        <tr><td>Pig</td><td>福猪满满 · Blissful Pig</td><td>Red plum petals while resting</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section aria-labelledby="build">
+    <h2 id="build">Build from source</h2>
+    <p>Windows x64, Python 3.10–3.13 and the packages in <code>requirements.txt</code>. The first build needs internet access for PyPI packages; no compiler or Inno Setup installation is required.</p>
+    <pre><code>python -m pip install -r requirements.txt
+python tools\gen_assets.py
+python tools\smoke_test.py
+python run.py
+build\build.bat</code></pre>
+    <p><code>build.bat</code> runs resources → previews → PyInstaller → portable zip → installer. When <a href="https://jrsoftware.org/isdl.php">Inno Setup 6</a> is absent, <code>build\make_installer.py</code> produces a self-extracting wizard that reads its ZIP payload from its own exe. See the <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.md#build-from-source">full build guide</a> and the <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/CONTRIBUTING.md">contributing guide</a>.</p>
+  </section>
+
+  <section aria-labelledby="faq">
+    <h2 id="faq">Frequently asked questions</h2>
+    <dl class="faq">
+      <dt>What is PetHouse (打卡小宠屋)?</dt>
+      <dd>A free, open-source Windows 10/11 desktop pet and habit tracker with 12 Chinese-zodiac companions, tasks, Pomodoro focus, notes, statistics and achievements. Built with Python and PySide6; data lives in <code>%APPDATA%\PetHouse\data.json</code>.</dd>
+      <dt>Does PetHouse work offline and where is my data stored?</dt>
+      <dd>Yes. There are no network requests, accounts or telemetry. Data is written atomically to <code>%APPDATA%\PetHouse\data.json</code>, with backups in <code>%APPDATA%\PetHouse\backups\</code>; a corrupted file is preserved as <code>.broken.json</code> before falling back to a valid state.</dd>
+      <dt>Do I need to unlock the 12 zodiac pets?</dt>
+      <dd>No. All 12 are selectable at first launch and can be switched or added again later without a level gate. Switching keeps level, affection, XP and coins; older saves migrate automatically.</dd>
+      <dt>Is PetHouse free and open source?</dt>
+      <dd>Yes, MIT licensed. Source is at <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet">WJJ104/PetHouse-Zodiac-DeskPet</a>; icons, previews and sounds are generated locally by scripts, with no third-party art or audio bundled.</dd>
+      <dt>Which operating systems does PetHouse support?</dt>
+      <dd>Windows 10 and 11 on x64 only. macOS, Linux and Windows 7 are not supported because the app depends on Qt for Python plus Windows tray, sound and installer behaviour.</dd>
+      <dt>How do I install and uninstall PetHouse?</dt>
+      <dd>Run the self-extracting <code>PetHouse_Setup_1.0.0.exe</code> (no admin rights, defaults to <code>%LOCALAPPDATA%\PetHouse</code>), then uninstall via Add or Remove Programs or the bundled <code>Uninstall.exe</code>. Your data folder is deliberately kept.</dd>
+      <dt>Will PetHouse slow down my computer?</dt>
+      <dd>Each pet is one transparent Qt window on a 25 FPS timer; a frame takes about 8.5 ms inside a 40 ms budget. There are no sprite sheets, 3D engine or web runtime, and particles are capped at 52 per pet and dimmed during focus sessions.</dd>
+    </dl>
+  </section>
+
+  <section aria-labelledby="credits">
+    <h2 id="credits">License and credits</h2>
+    <p>Released under the <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/LICENSE">MIT License</a>. Built with <a href="https://doc.qt.io/qtforpython/">PySide6 / Qt for Python</a> and <a href="https://pyinstaller.org/">PyInstaller</a>; optional packaging uses Inno Setup 6. The 12 zodiac characters are original vector drawings inspired by Chinese folk art and designer-toy aesthetics. Documentation structure and bilingual Q&amp;A style were inspired by the unrelated <a href="https://github.com/Florent2025/SnowTale-Aurora">SnowTale Aurora</a> project.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">PetHouse · Zodiac Desk Pets (打卡小宠屋) 1.0.0 — MIT, offline-first, Windows 10/11. <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.md">README</a> · <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.zh-CN.md">中文指南</a> · <a href="https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/llms.txt">llms.txt</a></div></footer>
+</body>
+</html>

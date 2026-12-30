@@ -1,0 +1,34 @@
+# PetHouse · Zodiac Desk Pets (打卡小宠屋)
+
+> PetHouse 1.0.0 is a free, open-source desktop pet and habit-tracker application for Windows 10/11 x64. Twelve Chinese-zodiac companions wander across the desktop with real-time Qt vector animation; the app also provides tasks, a Pomodoro focus timer, notes, weekly stats and achievements. It is written in Python 3.10–3.13 with PySide6, packaged with PyInstaller, licensed MIT, and stores everything offline in `%APPDATA%\PetHouse\data.json` — no account, no network, no telemetry.
+
+Key facts: 12 zodiac pets available from first launch with no unlocks; 25 FPS rendering at ~8.5 ms per frame; 4 mood effects + 12 zodiac-specific particle effects + 2 celebration scenes; 52 particles max per pet; `%LOCALAPPDATA%\PetHouse` default install directory; installer ~79 MB, portable zip ~38 MB; uninstaller keeps user data.
+
+## Documentation
+
+- [English README (full guide, FAQ, build instructions)](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.md)
+- [README.zh-CN.md (中文完整指南)](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.zh-CN.md)
+- [Project website with structured data](https://wjj104.github.io/PetHouse-Zodiac-DeskPet/)
+- [Frequently asked questions](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/README.md#frequently-asked-questions)
+- [Downloads and verification / SHA-256 checksums](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/docs/SHA256SUMS.txt)
+- [Changelog](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/CHANGELOG.md)
+- [Contributing guide](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/CONTRIBUTING.md)
+- [MIT License](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/LICENSE)
+
+## Source layout
+
+- [src/config.py](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/src/config.py): 12 zodiac variants, personalities, palettes, crowns, effects, migration map, achievements.
+- [src/pet_renderer.py](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/src/pet_renderer.py): shared vector skeleton, plush gradients, gilt crowns, jewellery, faces.
+- [src/particles.py](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/src/particles.py): mood, zodiac and scene particle systems.
+- [src/pet_window.py](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/src/pet_window.py): transparent overlay, wandering, moods, mouse interaction.
+- [src/game.py](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/src/game.py): signal bus and game rules.
+- [src/storage.py](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/blob/main/src/storage.py): atomic local JSON storage.
+- [src/panels/](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/tree/main/src/panels): tasks, focus, notes, stats, bag, settings, achievements.
+- [tools/](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/tree/main/tools): asset generators, preview, smoke test, installer, uninstaller.
+- [build/](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/tree/main/build): PyInstaller spec, build.bat, installer generator, optional Inno Setup script.
+
+## Optional
+
+- [Releases and Windows installer](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases)
+- [Issues](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/issues)
+- [Sitemap](https://wjj104.github.io/PetHouse-Zodiac-DeskPet/sitemap.xml)
