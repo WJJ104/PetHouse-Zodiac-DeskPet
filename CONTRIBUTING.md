@@ -36,8 +36,8 @@ python -m compileall -q src tools build
 1. Fork and create a branch from `main`.
 2. Describe what changed and which Windows/Python versions you tested.
 3. Include the smoke-test result and, for visual changes, a regenerated preview.
-4. Open a PR linking the related [issue](../../issues).
+4. Open a PR linking the related [issue](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/issues).
 
 ## Reporting bugs
 
-Open an [issue](../../issues) with the Windows version, Python or installer version, the relevant panel, and clear steps to reproduce. Remove private content from screenshots and from any excerpt of `data.json`.
+Open an [issue](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/issues) with the Windows version, Python or installer version, the relevant panel, and clear steps to reproduce. Remove private content from screenshots and from any excerpt of `data.json`.
