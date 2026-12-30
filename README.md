@@ -4,9 +4,9 @@
 
 **打卡小宠屋**是一款开源的 Windows 桌面飘宠软件，12 只国风生肖瑞兽陪你打卡、专注、记手账，数据只保存在本机。[阅读中文指南](README.zh-CN.md)
 
-[Download for Windows x64](../../releases) · [Project website](https://wjj104.github.io/PetHouse-Zodiac-DeskPet/) · [AI-readable summary](llms.txt) · [Source code](../../)
+[Download for Windows x64](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases/tag/v1.0.0) · [Project website](https://wjj104.github.io/PetHouse-Zodiac-DeskPet/) · [AI-readable summary](llms.txt) · [Source code](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet)
 
-> If the Releases page has no assets yet, run `build\build.bat` (or `python build/make_installer.py`) to produce `release/PetHouse_Setup_1.0.0.exe` locally. [Verify the checksum](docs/SHA256SUMS.txt).
+> Windows may show an "unknown publisher" warning because the binaries are unsigned. [Verify the SHA-256 checksums](docs/SHA256SUMS.txt) before installing. To rebuild them locally, run `build\build.bat`.
 
 ## Key facts
 
@@ -26,7 +26,7 @@
 
 ## How do I install PetHouse on Windows?
 
-1. Download the [v1.0.0 installer](../../releases) or build it with `build\build.bat`. The installer works for the current Windows user, needs no administrator rights, and defaults to `%LOCALAPPDATA%\PetHouse`. The unsigned binary may show an "unknown publisher" warning; verify it with `Get-FileHash` against [docs/SHA256SUMS.txt](docs/SHA256SUMS.txt).
+1. Download the [v1.0.0 installer](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases/tag/v1.0.0) or build it with `build\build.bat`. The installer works for the current Windows user, needs no administrator rights, and defaults to `%LOCALAPPDATA%\PetHouse`. The unsigned binary may show an "unknown publisher" warning; verify it with `Get-FileHash` against [docs/SHA256SUMS.txt](docs/SHA256SUMS.txt).
 2. Start **PetHouse**. The "Choose your companion" wizard shows all **12 zodiac pets grouped by family** — pick any one, no unlock required. A transparent, borderless pet immediately begins wandering on the desktop, and the main panel opens beside it.
 3. Add a task in **Tasks**, start a 25/5 focus session in **Focus**, and watch the pet quiet down while you work. Complete a task to trigger a celebration: gold halo, coin rain, hearts and a small reward of XP and coins. Use the system tray to show/hide pets or quit.
 
@@ -66,7 +66,7 @@ State particles are emitted at a low rate (`particles.ambient()`): hearts and st
 - **Notes**: auto-saving lightweight notes, can be disabled.
 - **Stats**: today's completed tasks, focus minutes, pet level and affection, plus a hand-drawn weekly line chart and a gold progress ring (4 standard Pomodoros = 100 minutes).
 - **Settings**: wander speed, effects, brightness, size, opacity, always-on-top, sounds, reminders, local backup / restore / reset.
-- **Achievements**: 12 badges including daily streaks, first zodiac encounter,Six Harmonies Beasts and Zodiac Collector, each with a one-time coin reward. A rock-paper-scissors mini-game is a small easter egg.
+- **Achievements**: 12 badges including daily streaks, first zodiac encounter, Six Harmonies Beasts and Zodiac Collector, each with a one-time coin reward. A rock-paper-scissors mini-game is a small easter egg.
 
 The interface uses a Chinese-inspired warm-gold, ivory and vermilion theme (`widgets.APP_QSS`) with a live pet badge in the sidebar and 180 ms page fades.
 
@@ -126,7 +126,7 @@ Get-FileHash .\release\PetHouse_Setup_1.0.0.exe -Algorithm SHA256
 Get-FileHash .\release\PetHouse_Portable.zip -Algorithm SHA256
 ```
 
-Compare with [docs/SHA256SUMS.txt](docs/SHA256SUMS.txt) · [Releases](../../releases) · [Portable zip](release/PetHouse_Portable.zip) (local build output, not committed to Git).
+Compare with [docs/SHA256SUMS.txt](docs/SHA256SUMS.txt) · [Releases with installer and portable zip](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/releases/tag/v1.0.0) · [Build from source](#build-from-source).
 
 The installer lets you choose the folder (default `%LOCALAPPDATA%\PetHouse`), offers a desktop shortcut and autostart, and can launch the app when finished. It also supports unattended installs:
 
@@ -165,7 +165,7 @@ Project layout:
 - [`tools/`](tools) — asset, preview, smoke-test, installer and uninstaller scripts.
 - [`build/`](build) — PyInstaller spec, one-click build, installer generator and optional Inno Setup script.
 
-Please [open an issue](../../issues) with your Windows version, Python version and steps to reproduce. Remove private content from screenshots and data excerpts.
+Please [open an issue](https://github.com/WJJ104/PetHouse-Zodiac-DeskPet/issues) with your Windows version, Python version and steps to reproduce. Remove private content from screenshots and data excerpts.
 
 ## License and credits
 
